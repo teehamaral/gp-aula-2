@@ -5,7 +5,7 @@ description = ""
 authors = [
     {name = "Teeh Amaral",email = "teehamaral1992@gmail.com"},
     {name = "Nelson Filho",email = "nelson.lapf@gmail.com"},
-    {name = "Henrique Silva",email = "henriquers.silva@gmail.com"},   
+    {name = "Henrique Silva",email = "henriquersilva.al@gmail.com"},
 ]
 readme = "README.md"
 requires-python = ">=3.12"
