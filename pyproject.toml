@@ -1,0 +1,19 @@
+[project]
+name = "aula-2"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Teeh Amaral",email = "teehamaral1992@gmail.com"},
+    {name = "Nelson Filho",email = "nelson.lapf@gmail.com"},
+    {name = "Henrique Silva",email = "henriquers.silva@gmail.com"},   
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "behave==1.3.3"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
